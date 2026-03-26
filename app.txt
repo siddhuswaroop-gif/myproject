@@ -1,2 +1,3 @@
 Hello world App
 Login feature added
+Critical bug fixed
